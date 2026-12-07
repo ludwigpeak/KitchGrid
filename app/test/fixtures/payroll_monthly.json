@@ -1,0 +1,89 @@
+{
+  "scenario": {
+    "regime": "PRIVATE_LFT",
+    "salaryType": "FIXED",
+    "insurance": "ORDINARY_IMSS",
+    "pensionerReentry": false,
+    "absences": false,
+    "incapacities": false,
+    "salaryChanges": false,
+    "separation": false,
+    "overtime": false,
+    "sundayPremium": false,
+    "holidayWork": false,
+    "specialRegime": false
+  },
+  "benefits": {
+    "salary": "15000",
+    "frequency": "MONTHLY",
+    "hireDate": "2025-01-01",
+    "cutoff": "2026-12-31"
+  },
+  "payroll": {
+    "salary": "15000",
+    "frequency": "MONTHLY",
+    "hireDate": "2025-01-01",
+    "periodStart": "2026-02-01",
+    "periodEnd": "2026-02-28",
+    "paymentDate": "2026-02-28",
+    "payConvention": "CONTRACT_FULL",
+    "paidDays": 30,
+    "insuredDays": 28,
+    "location": "Ciudad de México",
+    "zone": "GENERAL",
+    "professionalMinimum": {
+      "state": "CONFIRMED",
+      "value": false
+    },
+    "reportedSbc": {
+      "state": "CONFIRMED",
+      "value": "524.66"
+    },
+    "otherEarnings": {
+      "state": "CONFIRMED",
+      "value": []
+    },
+    "isrMethod": "MONTHLY",
+    "onlyGeneralMinimumInMonth": {
+      "state": "CONFIRMED",
+      "value": false
+    },
+    "subsidyEmployerSelected": {
+      "state": "CONFIRMED",
+      "value": true
+    },
+    "monthlyAccumulations": {
+      "state": "CONFIRMED",
+      "value": {
+        "month": "2026-02",
+        "closed": true,
+        "fullMonth": true,
+        "taxableBefore": "0",
+        "withheldBefore": "0",
+        "subsidyAppliedBefore": "0"
+      }
+    },
+    "deductions": {
+      "state": "CONFIRMED",
+      "value": {
+        "infonavit": {
+          "state": "CONFIRMED",
+          "value": "0"
+        },
+        "fonacot": {
+          "state": "CONFIRMED",
+          "value": "0"
+        },
+        "alimony": {
+          "state": "CONFIRMED",
+          "value": "0"
+        },
+        "other": {
+          "state": "CONFIRMED",
+          "value": "0"
+        }
+      }
+    }
+  },
+  "ptu": true
+}

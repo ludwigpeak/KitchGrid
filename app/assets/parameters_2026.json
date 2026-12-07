@@ -1,0 +1,701 @@
+{
+  "version": "mx-2026.1",
+  "parameters": [
+    {
+      "id": "aguinaldo_min",
+      "value": "15",
+      "unit": "days",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "article": "87 p1",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "1975-12-31 p2",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "premium_min",
+      "value": "0.25",
+      "unit": "fraction",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "article": "80",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "vacation_rule",
+      "value": {
+        "1": 12,
+        "2": 14,
+        "3": 16,
+        "4": 18,
+        "5": 20,
+        "6-10": 22,
+        "11-15": 24,
+        "fiveYearIncrement": 2
+      },
+      "unit": "days",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LFT.pdf",
+      "article": "76 p1-p2; transitorios 2022 primero/segundo",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2022-12-27",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2023-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "minimum_GENERAL",
+      "value": "315.04",
+      "unit": "MXN/day",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5775534",
+      "article": "resolutivo tercero",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-09",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "minimum_ZLFN",
+      "value": "440.87",
+      "unit": "MXN/day",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5775534",
+      "article": "resolutivo tercero",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-09",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "uma_daily",
+      "value": "113.14",
+      "unit": "MXN/day",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/uma/uma2025.pdf",
+      "article": "valor publicado INEGI",
+      "to": "2026-01-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-01-10",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-01-31"
+      },
+      "legalEffectiveFrom": "2025-02-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "uma_monthly",
+      "value": "3439.46",
+      "unit": "MXN/month",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/uma/uma2025.pdf",
+      "article": "valor publicado INEGI",
+      "to": "2026-01-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-01-10",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-01-31"
+      },
+      "legalEffectiveFrom": "2025-02-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "uma_daily",
+      "value": "117.31",
+      "unit": "MXN/day",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf",
+      "article": "valor publicado INEGI",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2026-01-09",
+      "from": "2026-02-01",
+      "supportedWindow": {
+        "from": "2026-02-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-02-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "uma_monthly",
+      "value": "3566.22",
+      "unit": "MXN/month",
+      "source": "https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2026/uma/uma2026.pdf",
+      "article": "valor publicado INEGI",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2026-01-09",
+      "from": "2026-02-01",
+      "supportedWindow": {
+        "from": "2026-02-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-02-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "subsidy_rate",
+      "value": "0.1559",
+      "unit": "fraction",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5777649",
+      "article": "transitorio segundo",
+      "to": "2026-01-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-31",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-01-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "subsidy_rate",
+      "value": "0.1502",
+      "unit": "fraction",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5777649",
+      "article": "segundo p1",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-31",
+      "from": "2026-02-01",
+      "supportedWindow": {
+        "from": "2026-02-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-02-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "subsidy_limit",
+      "value": "11492.66",
+      "unit": "MXN/month",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5777649",
+      "article": "segundo p1",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-31",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "subsidy_divisor",
+      "value": "30.4",
+      "unit": "days",
+      "source": "https://sidof.segob.gob.mx/notas/docFuente/5777649",
+      "article": "segundo p3",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-31",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "sbc_cap",
+      "value": "25",
+      "unit": "UMA/day",
+      "source": "https://www.imss.gob.mx/sites/all/statics/pdf/informes/20172018/22-Anexos.pdf",
+      "article": "LSS 28; desindexación; cuadro A.3 nota 5",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "sbc_threshold",
+      "value": "3",
+      "unit": "UMA/day",
+      "source": "https://www.imss.gob.mx/sites/all/statics/pdf/informes/20172018/22-Anexos.pdf",
+      "article": "LSS 106 II; cuadro A.3",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "integration_denominator",
+      "value": "365",
+      "unit": "days",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "article": "27 p1,30 I; convención anualización uniforme",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "exemption_AGUINALDO",
+      "value": "30",
+      "unit": "UMA daily",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+      "article": "93 XIV; XV; desindexación CPEUM transitorio tercero",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "exemption_VACATION_PREMIUM",
+      "value": "15",
+      "unit": "UMA daily",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+      "article": "93 XIV; XV; desindexación CPEUM transitorio tercero",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "exemption_PTU",
+      "value": "15",
+      "unit": "UMA daily",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LISR.pdf",
+      "article": "93 XIV; XV; desindexación CPEUM transitorio tercero",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "pension_medical",
+      "value": "0.00375",
+      "unit": "fraction",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "article": "25 p2",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "cash_sickness",
+      "value": "0.0025",
+      "unit": "fraction",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "article": "107 II",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "disability_life",
+      "value": "0.00625",
+      "unit": "fraction",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "article": "147",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "old_age",
+      "value": "0.01125",
+      "unit": "fraction",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "article": "168 II b",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "excess_sickness",
+      "value": "0.004",
+      "unit": "fraction",
+      "source": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LSS.pdf",
+      "article": "106 II; transitorio DECIMO NOVENO original p2: 2%-10×0.16%=0.40%",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": null,
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": null,
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "isr_WEEKLY",
+      "value": [
+        {
+          "lower": "0.01",
+          "upper": "194.46",
+          "fixed": "0.00",
+          "percent": "1.92"
+        },
+        {
+          "lower": "194.47",
+          "upper": "1650.67",
+          "fixed": "3.71",
+          "percent": "6.40"
+        },
+        {
+          "lower": "1650.68",
+          "upper": "2900.87",
+          "fixed": "96.95",
+          "percent": "10.88"
+        },
+        {
+          "lower": "2900.88",
+          "upper": "3372.11",
+          "fixed": "232.96",
+          "percent": "16.00"
+        },
+        {
+          "lower": "3372.12",
+          "upper": "4037.32",
+          "fixed": "308.35",
+          "percent": "17.92"
+        },
+        {
+          "lower": "4037.33",
+          "upper": "8142.75",
+          "fixed": "427.56",
+          "percent": "21.36"
+        },
+        {
+          "lower": "8142.76",
+          "upper": "12834.08",
+          "fixed": "1304.45",
+          "percent": "23.52"
+        },
+        {
+          "lower": "12834.09",
+          "upper": "24502.45",
+          "fixed": "2407.86",
+          "percent": "30.00"
+        },
+        {
+          "lower": "24502.46",
+          "upper": "32669.91",
+          "fixed": "5908.35",
+          "percent": "32.00"
+        },
+        {
+          "lower": "32669.92",
+          "upper": "98009.66",
+          "fixed": "8521.94",
+          "percent": "34.00"
+        },
+        {
+          "lower": "98009.67",
+          "upper": null,
+          "fixed": "30737.49",
+          "percent": "35.00"
+        }
+      ],
+      "unit": "MXN/period; marginal percent",
+      "source": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf",
+      "article": "B.II",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-28",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "isr_FORTNIGHTLY",
+      "value": [
+        {
+          "lower": "0.01",
+          "upper": "416.70",
+          "fixed": "0.00",
+          "percent": "1.92"
+        },
+        {
+          "lower": "416.71",
+          "upper": "3537.15",
+          "fixed": "7.95",
+          "percent": "6.40"
+        },
+        {
+          "lower": "3537.16",
+          "upper": "6216.15",
+          "fixed": "207.75",
+          "percent": "10.88"
+        },
+        {
+          "lower": "6216.16",
+          "upper": "7225.95",
+          "fixed": "499.20",
+          "percent": "16.00"
+        },
+        {
+          "lower": "7225.96",
+          "upper": "8651.40",
+          "fixed": "660.75",
+          "percent": "17.92"
+        },
+        {
+          "lower": "8651.41",
+          "upper": "17448.75",
+          "fixed": "916.20",
+          "percent": "21.36"
+        },
+        {
+          "lower": "17448.76",
+          "upper": "27501.60",
+          "fixed": "2795.25",
+          "percent": "23.52"
+        },
+        {
+          "lower": "27501.61",
+          "upper": "52505.25",
+          "fixed": "5159.70",
+          "percent": "30.00"
+        },
+        {
+          "lower": "52505.26",
+          "upper": "70006.95",
+          "fixed": "12660.75",
+          "percent": "32.00"
+        },
+        {
+          "lower": "70006.96",
+          "upper": "210020.70",
+          "fixed": "18261.30",
+          "percent": "34.00"
+        },
+        {
+          "lower": "210020.71",
+          "upper": null,
+          "fixed": "65866.05",
+          "percent": "35.00"
+        }
+      ],
+      "unit": "MXN/period; marginal percent",
+      "source": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf",
+      "article": "B.IV",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-28",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    },
+    {
+      "id": "isr_MONTHLY",
+      "value": [
+        {
+          "lower": "0.01",
+          "upper": "844.59",
+          "fixed": "0.00",
+          "percent": "1.92"
+        },
+        {
+          "lower": "844.60",
+          "upper": "7168.51",
+          "fixed": "16.22",
+          "percent": "6.40"
+        },
+        {
+          "lower": "7168.52",
+          "upper": "12598.02",
+          "fixed": "420.95",
+          "percent": "10.88"
+        },
+        {
+          "lower": "12598.03",
+          "upper": "14644.64",
+          "fixed": "1011.68",
+          "percent": "16.00"
+        },
+        {
+          "lower": "14644.65",
+          "upper": "17533.64",
+          "fixed": "1339.14",
+          "percent": "17.92"
+        },
+        {
+          "lower": "17533.65",
+          "upper": "35362.83",
+          "fixed": "1856.84",
+          "percent": "21.36"
+        },
+        {
+          "lower": "35362.84",
+          "upper": "55736.68",
+          "fixed": "5665.16",
+          "percent": "23.52"
+        },
+        {
+          "lower": "55736.69",
+          "upper": "106410.50",
+          "fixed": "10457.09",
+          "percent": "30.00"
+        },
+        {
+          "lower": "106410.51",
+          "upper": "141880.66",
+          "fixed": "25659.23",
+          "percent": "32.00"
+        },
+        {
+          "lower": "141880.67",
+          "upper": "425641.99",
+          "fixed": "37009.69",
+          "percent": "34.00"
+        },
+        {
+          "lower": "425642.00",
+          "upper": null,
+          "fixed": "133488.54",
+          "percent": "35.00"
+        }
+      ],
+      "unit": "MXN/period; marginal percent",
+      "source": "https://www.sat.gob.mx/minisitio/NormatividadRMFyRGCE/documentos2026/rmf/anexos/Anexo-8-RMF-2026_DOF-28122025.pdf",
+      "article": "B.V",
+      "to": "2026-12-31",
+      "consulted": "2026-10-04",
+      "version": "mx-2026.1",
+      "reform": "2025-12-28",
+      "from": "2026-01-01",
+      "supportedWindow": {
+        "from": "2026-01-01",
+        "to": "2026-12-31"
+      },
+      "legalEffectiveFrom": "2026-01-01",
+      "validityNote": "from/to delimitan reglas habilitadas en el paquete; legalEffectiveFrom solo cuando se verificó comienzo de esa vigencia específica."
+    }
+  ]
+}

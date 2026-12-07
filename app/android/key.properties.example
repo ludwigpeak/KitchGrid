@@ -1,0 +1,5 @@
+# Copy to key.properties and fill locally. Never commit the real file.
+storePassword=REPLACE_LOCALLY
+keyPassword=REPLACE_LOCALLY
+keyAlias=kitchgrid-upload
+storeFile=kitchgrid-upload.jks

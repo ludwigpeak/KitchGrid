@@ -1,0 +1,10 @@
+{
+  "lib\\calculadora_laboral_mexico.dart": "0e4902cb09faec977d6ac9c3cc4e3d0b81f26cad987522ccda64d0601db4e6f7",
+  "lib\\src\\benefits.dart": "e402581cc236fef0c4255f64f6325dc532f109afa0687ca3ef906e0074b7c7bb",
+  "lib\\src\\comparison.dart": "8bea374324e2e01676921051a2d2d5be308a2d7b3739e9df6272bed6c0a57303",
+  "lib\\src\\contracts.dart": "3f5e51d94a47401c80a17868f9aeb28f8ab895cbc90e0619fd13d3372aec3c16",
+  "lib\\src\\decimal.dart": "76730a6a419c685bd8cd8dae04870a7f3ef61fb702be6ce88fa194994bef60cb",
+  "lib\\src\\exemptions.dart": "9084892081ae261e2978d7bfbda9c8b31289914579160aaeed1e9a5c633634ee",
+  "lib\\src\\parameters.dart": "e48649324c3927f4f7f2cebcb8215fa69242f2073a52ad222986f6cc82945f0c",
+  "lib\\src\\payroll.dart": "2996612f033bde92ab189f49fa12bde77da0bc4fc3e5d5a963bc883034a6ed3d"
+}

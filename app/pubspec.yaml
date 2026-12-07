@@ -1,0 +1,23 @@
+name: recetas_costeos_mx
+description: Recetas, costos y equilibrio de pequeños negocios en México.
+publish_to: none
+version: 0.0.1+1
+environment:
+  sdk: '>=3.13.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  calculadora_laboral_mexico:
+    path: packages/laboral_backend
+  google_mobile_ads: 9.2.0
+  http: 1.6.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/parameters_2026.json
+    - assets/privacy_policy.txt

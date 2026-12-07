@@ -1,0 +1,5 @@
+name: calculadora_laboral_mexico
+version: 0.2.1
+publish_to: none
+environment:
+  sdk: ">=3.4.0 <4.0.0"
