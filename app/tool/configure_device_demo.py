@@ -30,17 +30,17 @@ def merge(current, demo):
             existing = {r['id'] for r in result[key]}
             result[key].extend(copy.deepcopy(r) for r in demo[key] if r['id'] not in existing)
         name = result['settings'].get('name','')
-        result['settings']['name'] = (name+' · DEMO Provenza') if name and 'DEMO' not in name else (name or demo['settings']['name'])
+        result['settings']['name'] = (name+' · DEMO KitchGrid') if name and 'DEMO' not in name else (name or demo['settings']['name'])
         month = result['settings']['month']
         for row in result['expenses']:
-            if row['id'].startswith('demo-provenza-'): row['month'] = month
+            if row['id'].startswith('demo-kitchgrid-'): row['month'] = month
         for row in result['sales']:
-            if row['id'].startswith('demo-provenza-'): row['date'] = month+'-07'
+            if row['id'].startswith('demo-kitchgrid-'): row['date'] = month+'-07'
         result['settings']['completeExpenses'] = False
         if str(result['settings'].get('goal','0')) in {'0','0.00',''}:
             result['settings']['goal'] = demo['settings']['goal']
     result['events'].append({'id':'demo-import-'+uuid.uuid4().hex,
-        'date':datetime.now().isoformat(),'action':'Cargar DEMO FICTICIA basada en estructura Provenza'})
+        'date':datetime.now().isoformat(),'action':'Cargar DEMO FICTICIA basada en estructura KitchGrid'})
     result['demo'] = copy.deepcopy(demo['demo'])
     return result
 
@@ -67,7 +67,7 @@ def main():
     parser.add_argument('--payload',type=Path)
     args=parser.parse_args()
     here=Path(__file__).resolve().parent
-    candidates=[here/'provenza-demo.json',here.parent/'provenza-demo.json',here.parents[1]/'demo/provenza-demo.json']
+    candidates=[here/'kitchgrid-demo.json',here.parent/'kitchgrid-demo.json',here.parents[1]/'demo/kitchgrid-demo.json']
     payload=args.payload or next((p for p in candidates if p.is_file()),candidates[0])
     demo=json.loads(payload.read_text(encoding='utf-8'))
     if demo.get('demo',{}).get('fictional') is not True: raise ValueError('Solo se admite la demo ficticia identificada.')

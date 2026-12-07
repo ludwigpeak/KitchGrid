@@ -29,9 +29,9 @@ flutter run
 
 Empieza por **Productos → Recetas → Negocio y Equipo**. Confirma los gastos y costos de personal antes de interpretar el resultado como utilidad completa. Los cálculos operativos son antes de impuestos sobre utilidad.
 
-## Demo Provenza
+## Demo KitchGrid
 
-[demo/provenza-demo.json](demo/provenza-demo.json) incluye 12 productos, 4 recetas, 8 gastos y 2 puestos ficticios. No son precios vigentes de tiendas ni datos reales de Provenza. Lee [las instrucciones](demo/LEEME_DEMO.md).
+[demo/kitchgrid-demo.json](demo/kitchgrid-demo.json) incluye 12 productos, 4 recetas, 8 gastos y 2 puestos ficticios. Son datos sintéticos de ejemplo, sin información de un negocio real ni precios vigentes de tiendas. Lee [las instrucciones](demo/LEEME_DEMO.md).
 
 La opción **Restaurar respaldo** sustituye los datos actuales: exporta primero una copia. El cargador opcional de PC `app/tool/configure_device_demo.py` respalda y combina registros por ID; requiere Python, Dart y ADB. Python no es una dependencia de la app Android.
 

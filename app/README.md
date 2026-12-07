@@ -45,7 +45,7 @@ Sin cuenta ni servidor de negocio; SQLite en almacenamiento privado Android, res
 
 ## Backend laboral
 
-Copia de `calculadora_laboral_mexico` 0.2.1 con código original conservado y hashes en `assets/backend_manifest.json`. La versión del motor es independiente de la app 0.0.1. El catálogo fiscal habilita 2026; el motor rechaza fechas no soportadas. No se modificaron los proyectos originales ni la carpeta de Interpretando Ando.
+Copia de `calculadora_laboral_mexico` 0.2.1 con código original conservado y hashes en `assets/backend_manifest.json`. La versión del motor es independiente de la app 0.0.1. El catálogo fiscal habilita 2026; el motor rechaza fechas no soportadas. No se modificaron los proyectos originales ni la carpeta de otros proyectos.
 
 ## Resultado del primer build
 

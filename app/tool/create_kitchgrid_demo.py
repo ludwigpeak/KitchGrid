@@ -3,7 +3,7 @@ from pathlib import Path
 from datetime import date
 import json
 
-PREFIX = 'demo-provenza-'
+PREFIX = 'demo-kitchgrid-'
 
 def dataset():
     today = date.today().isoformat()
@@ -79,17 +79,16 @@ def dataset():
             ('Puesto cocina','Cocina','18000','4500','1000'),
             ('Puesto caja','Caja / barra','12500','3125','700'),
         ])]
-    return dict(schema=1, revision=0, settings=dict(name='Provenza · DEMO FICTICIA',
+    return dict(schema=1, revision=0, settings=dict(name='KitchGrid · DEMO FICTICIA',
         state='',city='',cp='',month=month,days='25',goal='15000',completeExpenses=False),
         products=products, recipes=recipes, expenses=expenses, employees=employees,
         sales=[],quotes=[],events=[],
         demo=dict(fictional=True, prefix=PREFIX,
-            source='Estructura de Provenza 2.1; ingredientes, cantidades, precios y personal ficticios',
-            sourceUrl='https://docs.google.com/spreadsheets/d/1bQwPADyApM-J64awfClsgU7ySLSpGXCRg23IgNsMOkU/edit'))
+            source='Datos sintéticos creados para demostrar KitchGrid; no representan un negocio real.'))
 
 if __name__ == '__main__':
     import sys
-    target = Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).parent/'provenza-demo.json'
+    target = Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).parent/'kitchgrid-demo.json'
     target.parent.mkdir(parents=True,exist_ok=True)
     target.write_text(json.dumps(dataset(),ensure_ascii=False,indent=2),encoding='utf-8')
     print(target.resolve())

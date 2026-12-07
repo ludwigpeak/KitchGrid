@@ -45,7 +45,7 @@ Pendientes adicionales: entidad federativa para impuesto sobre nómina; modo pre
 - La ubicación la configura cada cliente; P-04 deja de ser una pregunta al dueño del proyecto. La aplicación debe solicitarla cuando corresponda.
 - Flutter seleccionado como implementación; sin cambios en los proyectos previos.
 - Confirmado: añadir AdMob y ambas funciones de idiomas, interfaz y traducción de recetas.
-- La carpeta de Interpretando Ando solo puede consultarse: no mover ni modificar nada.
+- La carpeta de otros proyectos solo puede consultarse: no mover ni modificar nada.
 - La integración de Google Cloud necesita servicio y configuración; no se autorizan por este requisito despliegues facturables ni publicación comercial automática.
 
 ## Nombre confirmado

@@ -20,6 +20,6 @@ El error de permisos con /workspace fue transitorio y el ejecutor volvió a func
 
 El código inicial incluye catálogo manual, recetas/subrecetas, motor exacto, compras, ventas, gastos fijos mensuales, presupuesto de personal, equilibrio por mezcla, SQLite, respaldos y PDF. AdMob usa ID de prueba, sin formato comercial activo. Cliente HTTPS de traducción preparado, sin servicio Google Cloud configurado; la interfaz propia permanece en español. Nómina fiscal guiada, cargos patronales automáticos, gastos mixtos, CSV, catálogo de tiendas e integración completa están pendientes y conservan casillas abiertas.
 
-La carpeta de Interpretando Ando no se movió ni modificó. El backend laboral original tampoco se modificó: se incluyó copia 0.2.1 verificada por hashes.
+La carpeta de otros proyectos no se movió ni modificó. El backend laboral original tampoco se modificó: se incluyó copia 0.2.1 verificada por hashes.
 
 Ver CHECKLIST.md y ESTADO_DESARROLLO.md dentro del proyecto para continuar. No se publica en Play ni se declara cierre funcional por tener un APK.

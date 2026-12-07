@@ -10,19 +10,11 @@ Cada ficha muestra dos tarjetas: “Recibe el empleado” y “Le cuesta al nego
 
 La periodicidad contractual, días pagados, días cotizados y mes fiscal permanecen separados. Semana, quincena y mes usan las convenciones explícitas del contrato; no multiplicar cualquier nómina semanal por cuatro.
 
-## Revisión del backend existente
+## Motor laboral incluido
 
-Inspección estática realizada en esta sesión; no se ejecutaron nuevamente sus pruebas ni se modificó su código.
+El motor local `calculadora_laboral_mexico` 0.2.1 está incluido en `app/packages/laboral_backend/`. La integración usa `LaborEngine(Parameters).calculate` mediante `app/lib/integrations.dart`. El manifiesto `app/assets/backend_manifest.json` conserva los hashes del código incluido.
 
-| Ubicación relativa al workspace | Versión observada | Conclusión |
-| --- | --- | --- |
-| backend/pubspec.yaml | 0.2.0 | Original anterior; no elegirlo como base frente a la copia corregida |
-| mi_sueldo_mx/packages/laboral_backend/pubspec.yaml | 0.2.1 | Candidato a integración mediante adaptador y pruebas nuevas |
-| mi_sueldo_mx/packages/laboral_backend/lib/calculadora_laboral_mexico.dart | API LaborEngine(Parameters).calculate | Dart puro; módulos y estados independientes |
-| mi_sueldo_mx/packages/laboral_backend/lib/src/payroll.dart | ISR, cuotas obreras, neto | No contiene cálculo patronal completo |
-| mi_sueldo_mx/packages/laboral_backend/audit/AUDIT_REPORT.md | Auditoría histórica de 2026-10-05 | Reporta 463 pruebas y limitación de integración a pruebas; no acredita aptitud comercial completa |
-
-Revisados también README y contrato del original, README de la copia corregida y puntos de entrada/cálculo. No confundir las 463 pruebas históricas reportadas con pruebas ejecutadas ahora. No copiar el backend sin fijar versión y hash y comprobar regresiones.
+El motor cubre escenarios ordinarios soportados, ISR, cuotas obreras, neto y prestaciones dentro del catálogo 2026. No contiene cálculo patronal integral ni impuesto estatal sobre nómina. Su versión es independiente de la versión de KitchGrid. Las comprobaciones ejecutadas se documentan en ESTADO_DESARROLLO.md; no se depende de informes de otros proyectos.
 
 ## Reutilización y brechas
 

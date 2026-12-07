@@ -1,0 +1,676 @@
+{
+  "schema": 1,
+  "revision": 0,
+  "settings": {
+    "name": "KitchGrid · DEMO FICTICIA",
+    "state": "",
+    "city": "",
+    "cp": "",
+    "month": "2026-12",
+    "days": "25",
+    "goal": "15000",
+    "completeExpenses": false
+  },
+  "products": [
+    {
+      "id": "demo-kitchgrid-product-tortilla",
+      "name": "Tortilla de maíz · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-tortilla",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-tortilla",
+          "amount": "30",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-tomate",
+      "name": "Tomate verde · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-tomate",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-tomate",
+          "amount": "35",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "0.95"
+    },
+    {
+      "id": "demo-kitchgrid-product-cebolla",
+      "name": "Cebolla · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-cebolla",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-cebolla",
+          "amount": "28",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "0.9"
+    },
+    {
+      "id": "demo-kitchgrid-product-aceite",
+      "name": "Aceite vegetal · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "ml",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-aceite",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-aceite",
+          "amount": "45",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-crema",
+      "name": "Crema · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "ml",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-crema",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-crema",
+          "amount": "75",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-queso",
+      "name": "Queso fresco · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-queso",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-queso",
+          "amount": "120",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-pollo",
+      "name": "Pollo · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-pollo",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-pollo",
+          "amount": "105",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "0.95"
+    },
+    {
+      "id": "demo-kitchgrid-product-sal",
+      "name": "Sal · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-sal",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-sal",
+          "amount": "20",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-arroz",
+      "name": "Arroz salvaje · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-arroz",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-arroz",
+          "amount": "135",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-limon",
+      "name": "Limón · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-limon",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-limon",
+          "amount": "40",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "0.8"
+    },
+    {
+      "id": "demo-kitchgrid-product-agua",
+      "name": "Agua · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "ml",
+      "content": "20000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-agua",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-agua",
+          "amount": "50",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    },
+    {
+      "id": "demo-kitchgrid-product-azucar",
+      "name": "Azúcar · DEMO",
+      "brand": "Marca ficticia",
+      "supplier": "Proveedor ficticio DEMO",
+      "unit": "g",
+      "content": "1000",
+      "packs": "1",
+      "priceId": "demo-kitchgrid-price-azucar",
+      "prices": [
+        {
+          "id": "demo-kitchgrid-price-azucar",
+          "amount": "32",
+          "date": "2026-12-07",
+          "source": "Estimación",
+          "note": "Dato ficticio, sin referencia a precio real de tienda",
+          "freeReason": "",
+          "location": "",
+          "channel": "DEMO"
+        }
+      ],
+      "yield": "1"
+    }
+  ],
+  "recipes": [
+    {
+      "id": "demo-kitchgrid-recipe-arroz-salvaje",
+      "name": "Arroz salvaje · DEMO",
+      "type": "Subreceta",
+      "portions": "10",
+      "output": "1000",
+      "unit": "g",
+      "price": "0",
+      "tax": "0.16",
+      "contingency": "0.05",
+      "extra": "0",
+      "target": "0.30",
+      "lines": [
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-arroz",
+          "quantity": "250",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-agua",
+          "quantity": "700",
+          "unit": "ml"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-cebolla",
+          "quantity": "100",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-aceite",
+          "quantity": "20",
+          "unit": "ml"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-sal",
+          "quantity": "5",
+          "unit": "g"
+        }
+      ],
+      "preparation": "DEMO FICTICIA. Cocer el arroz y registrar 1000 g de rendimiento final para este ejemplo."
+    },
+    {
+      "id": "demo-kitchgrid-recipe-chilaquiles",
+      "name": "Chilaquiles con pollo · DEMO",
+      "type": "Alimento",
+      "portions": "10",
+      "output": "10",
+      "unit": "pieza",
+      "price": "95",
+      "tax": "0.16",
+      "contingency": "0.05",
+      "extra": "20",
+      "target": "0.30",
+      "lines": [
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-tortilla",
+          "quantity": "1200",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-tomate",
+          "quantity": "1000",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-cebolla",
+          "quantity": "150",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-aceite",
+          "quantity": "100",
+          "unit": "ml"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-crema",
+          "quantity": "300",
+          "unit": "ml"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-queso",
+          "quantity": "200",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-pollo",
+          "quantity": "1000",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-sal",
+          "quantity": "20",
+          "unit": "g"
+        }
+      ],
+      "preparation": "DEMO FICTICIA. Preparar salsa, agregar tortilla y servir con pollo, crema y queso. Lote de 10 porciones."
+    },
+    {
+      "id": "demo-kitchgrid-recipe-pollo-arroz",
+      "name": "Pollo con arroz salvaje · DEMO",
+      "type": "Alimento",
+      "portions": "10",
+      "output": "10",
+      "unit": "pieza",
+      "price": "110",
+      "tax": "0.16",
+      "contingency": "0.05",
+      "extra": "20",
+      "target": "0.30",
+      "lines": [
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-pollo",
+          "quantity": "1800",
+          "unit": "g"
+        },
+        {
+          "kind": "recipe",
+          "ref": "demo-kitchgrid-recipe-arroz-salvaje",
+          "quantity": "1000",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-aceite",
+          "quantity": "50",
+          "unit": "ml"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-sal",
+          "quantity": "10",
+          "unit": "g"
+        }
+      ],
+      "preparation": "DEMO FICTICIA. Usar 1000 g de la subreceta Arroz salvaje para acompañar 10 porciones de pollo."
+    },
+    {
+      "id": "demo-kitchgrid-recipe-limonada",
+      "name": "Limonada · DEMO",
+      "type": "Bebida",
+      "portions": "10",
+      "output": "5000",
+      "unit": "ml",
+      "price": "35",
+      "tax": "0.16",
+      "contingency": "0.05",
+      "extra": "20",
+      "target": "0.30",
+      "lines": [
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-limon",
+          "quantity": "800",
+          "unit": "g"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-agua",
+          "quantity": "4000",
+          "unit": "ml"
+        },
+        {
+          "kind": "product",
+          "ref": "demo-kitchgrid-product-azucar",
+          "quantity": "350",
+          "unit": "g"
+        }
+      ],
+      "preparation": "DEMO FICTICIA. Preparar 5 litros para este ejemplo y dividir en 10 porciones. El precio es neto, antes de impuesto."
+    }
+  ],
+  "expenses": [
+    {
+      "id": "demo-kitchgrid-expense-0",
+      "name": "Renta · DEMO",
+      "category": "Renta",
+      "amount": "15000",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-1",
+      "name": "Luz fija · DEMO",
+      "category": "Luz (parte fija)",
+      "amount": "2800",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-2",
+      "name": "Agua fija · DEMO",
+      "category": "Agua (parte fija)",
+      "amount": "700",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-3",
+      "name": "Gas fijo · DEMO",
+      "category": "Gas (parte fija)",
+      "amount": "2300",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-4",
+      "name": "Internet · DEMO",
+      "category": "Internet",
+      "amount": "800",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-5",
+      "name": "Limpieza · DEMO",
+      "category": "Limpieza",
+      "amount": "1500",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-6",
+      "name": "Mantenimiento · DEMO",
+      "category": "Otro",
+      "amount": "900",
+      "month": "2026-12",
+      "kind": "fixed"
+    },
+    {
+      "id": "demo-kitchgrid-expense-7",
+      "name": "Administración · DEMO",
+      "category": "Administración",
+      "amount": "2000",
+      "month": "2026-12",
+      "kind": "fixed"
+    }
+  ],
+  "employees": [
+    {
+      "id": "demo-kitchgrid-employee-0",
+      "name": "Puesto cocina · DEMO",
+      "role": "Cocina",
+      "gross": "18000",
+      "charges": "4500",
+      "provision": "1000",
+      "source": "Importes ficticios para presupuesto; no cálculo de cuotas o impuestos",
+      "complete": false
+    },
+    {
+      "id": "demo-kitchgrid-employee-1",
+      "name": "Puesto caja · DEMO",
+      "role": "Caja / barra",
+      "gross": "12500",
+      "charges": "3125",
+      "provision": "700",
+      "source": "Importes ficticios para presupuesto; no cálculo de cuotas o impuestos",
+      "complete": false
+    }
+  ],
+  "sales": [
+    {
+      "id": "demo-kitchgrid-sale-chilaquiles",
+      "recipeId": "demo-kitchgrid-recipe-chilaquiles",
+      "name": "Chilaquiles con pollo · DEMO",
+      "date": "2026-12-07",
+      "quantity": "400",
+      "price": "95",
+      "variable": "27.140684210526",
+      "fictional": true
+    },
+    {
+      "id": "demo-kitchgrid-sale-pollo-arroz",
+      "recipeId": "demo-kitchgrid-recipe-pollo-arroz",
+      "name": "Pollo con arroz salvaje · DEMO",
+      "date": "2026-12-07",
+      "quantity": "300",
+      "price": "110",
+      "variable": "27.513848684211",
+      "fictional": true
+    },
+    {
+      "id": "demo-kitchgrid-sale-limonada",
+      "recipeId": "demo-kitchgrid-recipe-limonada",
+      "name": "Limonada · DEMO",
+      "date": "2026-12-07",
+      "quantity": "900",
+      "price": "35",
+      "variable": "8.426000000000",
+      "fictional": true
+    }
+  ],
+  "quotes": [],
+  "events": [],
+  "demo": {
+    "fictional": true,
+    "prefix": "demo-kitchgrid-",
+    "source": "Datos sintéticos creados para demostrar KitchGrid; no representan un negocio real.",
+    "expected": {
+      "fixed": "65825.00",
+      "sales": "102500.00",
+      "variable": "26693.83",
+      "result": "9981.17",
+      "mixPercent": {
+        "Chilaquiles": "25",
+        "Pollo con arroz": "18.75",
+        "Limonada": "56.25"
+      },
+      "breakEven": {
+        "lines": [
+          {
+            "name": "chilaquiles",
+            "weight": "0.25",
+            "price": "95",
+            "variable": "27.140684210526",
+            "units": "348.000000"
+          },
+          {
+            "name": "pollo-arroz",
+            "weight": "0.1875",
+            "price": "110",
+            "variable": "27.513848684211",
+            "units": "261.000000"
+          },
+          {
+            "name": "limonada",
+            "weight": "0.5625",
+            "price": "35",
+            "variable": "8.426000000000",
+            "units": "783.000000"
+          }
+        ],
+        "sales": "89175.00",
+        "variable": "23223.63",
+        "result": "126.37",
+        "theoretical": "1389.332789",
+        "fractional": false
+      },
+      "goal": {
+        "lines": [
+          {
+            "name": "chilaquiles",
+            "weight": "0.25",
+            "price": "95",
+            "variable": "27.140684210526",
+            "units": "428.000000"
+          },
+          {
+            "name": "pollo-arroz",
+            "weight": "0.1875",
+            "price": "110",
+            "variable": "27.513848684211",
+            "units": "321.000000"
+          },
+          {
+            "name": "limonada",
+            "weight": "0.5625",
+            "price": "35",
+            "variable": "8.426000000000",
+            "units": "963.000000"
+          }
+        ],
+        "sales": "109675.00",
+        "variable": "28562.40",
+        "result": "15287.60",
+        "theoretical": "1705.929703",
+        "fractional": false
+      }
+    }
+  }
+}

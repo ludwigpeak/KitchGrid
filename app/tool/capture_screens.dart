@@ -30,7 +30,7 @@ Future<void> main() async {
   await font.load();
   final store = AppStore();
   store.state = Map<String, dynamic>.from(
-    jsonDecode(await File('../demo/provenza-demo.json').readAsString()),
+    jsonDecode(await File('../demo/kitchgrid-demo.json').readAsString()),
   );
   final boundary = GlobalKey();
   runApp(

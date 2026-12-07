@@ -1,6 +1,6 @@
-# KitchGrid — demo ficticia basada en Provenza
+# KitchGrid - demo ficticia
 
-Datos de prueba autorizados por el usuario. Solo se toma como referencia la estructura de Provenza 2.1 y los nombres chilaquiles/arroz salvaje. Ingredientes, cantidades, precios, gastos, personal y ventas se inventaron para demostrar el funcionamiento; no son registros de Provenza ni precios reales de supermercados.
+Datos sintéticos para demostrar productos, recetas, gastos, personal y ventas. No representan registros de un negocio ni precios reales de supermercados.
 
 ## Contenido
 

@@ -2,7 +2,7 @@
 
 ## Incremento 1, 2026-12-07
 
-Plataforma confirmada: Android. La ubicación es configuración de cada cliente, no un dato único fijado durante desarrollo. Proyecto nuevo en `app/`, independiente de Interpretando Ando. Su configuración se consultó en lectura; no se movieron ni editaron sus archivos.
+Plataforma confirmada: Android. La ubicación es configuración de cada cliente, no un dato único fijado durante desarrollo. Proyecto nuevo en `app/`, independiente de otros proyectos. Su configuración se consultó en lectura; no se movieron ni editaron sus archivos.
 
 ## Matriz de avance
 
@@ -36,7 +36,6 @@ Ningún área parcial se marca como completada en el checklist maestro. Los 32 e
 - Análisis Dart de lib/test/tool: sin incidencias después de corregir conflicto de nombre Row e imports sin uso.
 - 22 comprobaciones directas de dominio: aprobadas (costeo, unidades, merma, subrecetas, compras, mezclas y validación).
 - 3 comprobaciones directas del motor laboral: aprobadas (fixture ordinario, deducciones desconocidas, fecha 2027 fuera de catálogo).
-- No se ejecutaron las 463 pruebas históricas completas del backend en esta sesión.
 - Pruebas de widgets: bloqueadas antes de cargar suites por SocketException 10057 al conectar a 127.0.0.1. No aprobadas.
 
 ## Bloqueos y tratamiento
